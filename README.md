@@ -12,7 +12,7 @@
 
 ## 🛠️ Projects
 ### 🔹 Breakout Ball Game
-A browser-based breakout game built with HTML, CSS, and JavaScript basics.
+A browser-based breakout game built with Pygame library in Python.
 
 ### 🔹 AI Agent Internship Project
 Worked on testing and feedback documentation for an AI Agent.
